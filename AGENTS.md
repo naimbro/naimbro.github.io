@@ -42,6 +42,7 @@ Academic personal website for **Naim Bro**, Assistant Professor at the School of
 | File | Course |
 |------|--------|
 | `teaching/2027_ai_research.html` | AI in Research (PhD, UAI) &mdash; based on the 2026 version |
+| `teaching/MEPP/2027_programa_ML_II.html` | Machine Learning (BDPP007): AI and Organizations (MEPP, UAI) &mdash; skeleton built on Mollick's "The Organizational AI Gap" 2x2; RAG/chatbot condensed into one class |
 
 ### Active courses (2026)
 

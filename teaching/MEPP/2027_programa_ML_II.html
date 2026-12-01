@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Machine Learning II</title>
+  <title>Machine Learning: IA y Organizaciones</title>
   <style>
     body {
       font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
@@ -99,43 +99,96 @@
       color: #2d6a23;
       font-weight: 600;
     }
+    table.mapa {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0 1.5em 0;
+      font-size: 0.95em;
+    }
+    table.mapa th, table.mapa td {
+      border: 1px solid #ccd6dd;
+      padding: 0.6em 0.8em;
+      text-align: left;
+      vertical-align: top;
+    }
+    table.mapa th {
+      background-color: #eaf2f8;
+      color: #0a3d62;
+    }
   </style>
 </head>
 
 <body>
-<h1>Machine Learning II: IA Generativa y Gobernanza en Organizaciones</h1>
+<h1>Machine Learning: IA y Organizaciones</h1>
 <div class="meta">
+  Asignatura: Machine Learning (BDPP007)<br>
   Profesor: Naim Bro (naim.bro.k [at] uai.cl)<br>
   Ayudante: Benjamín Palacios (bpalacios [at] alumnos.uai.cl)<br>
   Magíster en Economía y Políticas Públicas<br>
   Escuela de Gobierno, Universidad Adolfo Ibáñez, 2027
 </div>
 
-<div class="syllabus-warning">Borrador: fechas y contenidos por confirmar</div>
+<div class="syllabus-warning">Borrador: esqueleto del curso. Fechas, invitados, ejercicios y lecturas por confirmar</div>
 
 <div class="description">
-  <p><strong>Descripción general del curso:</strong> Machine Learning II es un curso aplicado cuyo objetivo central es
-  <strong>integrar inteligencia artificial —en particular IA generativa— en procesos del sector público</strong>
-  y de las organizaciones que trabajan con él, y <strong>gobernar</strong> esos sistemas una vez en uso.
+  <p><strong>Descripción general del curso:</strong> la IA ya aumenta la productividad de las personas,
+  pero ese aumento rara vez llega a la organización. Cada funcionario trabaja con su propia IA, en privado,
+  y la organización sigue funcionando igual que antes: una tecnología «de un jugador» en un mundo
+  «multijugador». Este curso trata de cerrar esa brecha: <strong>cómo se incorpora la IA a una organización
+  —en particular a una organización pública— y no solo al trabajo de cada persona</strong>.
   El foco está en aprender a:</p>
 
   <ul>
-    <li>Identificar cuellos de botella, ineficiencias o decisiones repetitivas en procesos públicos.</li>
-    <li>Formular soluciones basadas en ML e IA generativa con un <strong>nivel de madurez tecnológica (TRL) ≥ 4</strong>.</li>
-    <li>Diseñar sistemas socio-técnicos donde humanos, datos y modelos interactúan de forma responsable.</li>
-    <li>Usar LLMs como herramientas para análisis, documentación, prototipado y evaluación.</li>
-    <li>Diseñar el gobierno de la IA en una organización: quién decide, con qué controles y quién responde.</li>
-    <li>Producir proyectos presentables a desafíos públicos (p. ej. Laboratorio de Gobierno).</li>
+    <li>Diagnosticar cómo se usa hoy la IA en una organización y por qué ese uso no se convierte en capacidad colectiva.</li>
+    <li>Distinguir las formas en que una organización puede incorporar IA, con sus supuestos, ventajas y riesgos.</li>
+    <li>Entender lo suficiente de las herramientas (APIs de LLMs, RAG, agentes) para evaluar qué es factible.</li>
+    <li>Diseñar sistemas socio-técnicos donde humanos, datos y modelos interactúan de forma responsable: quién decide, con qué controles y quién responde.</li>
+    <li>Producir una propuesta de incorporación de IA para una organización pública real.</li>
   </ul>
 
-  <p>El curso combina cuatro dimensiones:</p>
+  <p>El esqueleto del curso es el marco de Ethan Mollick en
+  <a href="https://www.oneusefulthing.org/p/the-organizational-ai-gap" target="_blank">The Organizational AI Gap</a> (2026),
+  que ordena las formas de incorporar IA según dos ejes: si la IA participa como una <strong>entidad</strong>
+  con un rol o es una <strong>herramienta</strong> compartida, y si el cambio <strong>sostiene</strong>
+  la estructura actual de la organización o la <strong>transforma</strong>. Cada cuadrante es una clase:</p>
+
+  <table class="mapa">
+    <tr>
+      <th></th>
+      <th>Sostiene la estructura actual</th>
+      <th>Transforma la estructura</th>
+    </tr>
+    <tr>
+      <th>IA como entidad</th>
+      <td><strong>Compañera de equipo</strong> (clase 5)<br>La IA entra al equipo como un miembro más.</td>
+      <td><strong>Fábricas oscuras y crepusculares</strong> (clase 7)<br>Equipos de agentes reciben bloques completos de trabajo.</td>
+    </tr>
+    <tr>
+      <th>IA como herramienta</th>
+      <td><strong>Habilidades compartidas</strong> (clase 6)<br>La organización escribe y mantiene una biblioteca común de instrucciones.</td>
+      <td><strong>Sistema operativo organizacional</strong> (clase 8)<br>Pocos modelos conectan toda la organización y coordinan el trabajo.</td>
+    </tr>
+  </table>
+
+  <p>El curso combina tres dimensiones:</p>
   <ul>
-    <li><strong>Fundamentos:</strong> historia, límites y supuestos de la IA generativa.</li>
-    <li><strong>Herramientas:</strong> APIs de LLMs, embeddings, prompting estructurado y evaluación.</li>
-    <li><strong>Aplicación:</strong> proyectos que integran IA en procesos concretos del Estado.</li>
-    <li><strong>Gobernanza:</strong> derechos de decisión, clasificación de riesgo, regulación y ciclo de vida de sistemas de IA.</li>
+    <li><strong>Marco:</strong> la brecha entre productividad individual y organizacional, y los cuatro cuadrantes.</li>
+    <li><strong>Herramientas:</strong> APIs de LLMs y RAG, vistas en dos clases, como base para juzgar factibilidad.</li>
+    <li><strong>Aplicación:</strong> un proyecto grupal sobre una organización pública real.</li>
   </ul>
   </div>
+
+<div class="info">
+  <strong>Proyecto del curso:</strong> cada equipo elige una organización pública real (o una unidad dentro de ella)
+  y diseña cómo incorporar IA a nivel organizacional: diagnóstico del uso actual, cuadrante elegido y por qué,
+  piloto acotado, gobierno (quién decide y quién responde) y riesgos.
+  <br><br>
+  <strong>Organización de los equipos:</strong> cada equipo debe organizar su propio trabajo siguiendo uno de
+  los esquemas organizacionales revisados en el curso (compañera de equipo, habilidades compartidas,
+  fábrica oscura o crepuscular, sistema operativo), o una derivación de estos pensada por el propio equipo.
+  El equipo declara qué esquema eligió y, en la presentación final, cuenta cómo le funcionó.
+  <span class="syllabus-warning">Guías de entrega por publicar</span>
+</div>
 
 <div class="game-box">
     <strong>ML2 Master Game:</strong> En varias clases utilizaremos
@@ -160,23 +213,23 @@
 
   <li>
     <div class="class-block">
-      <h2>IA, procesos y sector público: marco del curso (05-03-2027)</h2>
+      <h2>La brecha organizacional de la IA: marco del curso (05-03-2027)</h2>
       <p>
-        Introducción al curso y a su lógica central: pasar de “modelos” a <strong>sistemas de decisión y gestión</strong>.
+        Por qué la productividad individual con IA no se convierte en productividad de la organización,
+        y el mapa de cuatro formas de incorporarla que ordena el resto del curso.
       </p>
       <ul>
         <li>Estructura del curso y método de evaluación</li>
-        <li>Presentación: IA en proceso pedagógico: <a href="https://docs.google.com/presentation/d/13iRbTvLedagZHuo1-k90_E7HcEtjzt5tzjd5u4iDouI/edit?usp=sharing" target="_blank">link</a></li>
-        <li>Presentación: proyectos de ML en el sector público: <a href="https://docs.google.com/presentation/d/1W-0r8Daei6QGeHWNDstZy128BhEC_tXgParNQ4-RzG8/edit?usp=sharing" target="_blank">link</a></li>
-        <li>Presentación: proyectos de curso — formación de equipos: <a href="https://docs.google.com/presentation/d/1vderUzWZOhBM-8gfQnoP2MymoK3nVV0g9C2q0rPQeHI/edit?usp=sharing" target="_blank">link</a></li>
-
-        <li><strong>Entregable próxima semana:</strong> ficha preliminar de problema, siguiendo los seis pasos de la fase 1 de la Guía de Referencia para Proyectos de Innovación Pública.
-        </li>
+        <li>IA «de un jugador» en un mundo «multijugador»: automatizar es fácil, expandir lo que la organización puede hacer es difícil</li>
+        <li>Los dos ejes: entidad / herramienta y sostener / transformar</li>
+        <li>Formación de equipos y elección de la organización del proyecto. Cada equipo elige además, de forma tentativa, el esquema con que se organizará internamente</li>
+        <li>Presentación: por publicar</li>
+        <li><strong>Entregable próxima semana:</strong> ficha de diagnóstico: quién usa IA hoy en la organización, para qué, y qué de eso queda disponible para el resto.</li>
 
         <li>Lecturas:</li>
         <ul>
+          <li><a href="https://www.oneusefulthing.org/p/the-organizational-ai-gap" target="_blank">The Organizational AI Gap (Mollick, 2026)</a> &mdash; lectura central del curso.</li>
           <li>Guía de referencia para proyectos de innovación pública: <a href="https://www.lab.gob.cl/guia-pi-4" target="_blank">Laboratorio de Gobierno – Proyectos de Innovación</a></li>
-          <li>Technology Readiness Levels for Machine Learning Systems: <a href="https://arxiv.org/abs/2101.03989" target="_blank">link</a></li>
         </ul>
       </ul>
     </div>
@@ -185,24 +238,17 @@
 
   <li>
     <div class="class-block">
-      <h2>LLMs vía API: del texto al sistema (12-03-2027)</h2>
+      <h2>Herramientas I. LLMs vía API: del texto al sistema (12-03-2027)</h2>
       <p>Uso práctico de APIs de LLMs (Gemini) para tareas estructuradas: clasificación, extracción, resumen, scoring y generación controlada.</p>
       <ul>
-        <li>Charla de María Paz Hermosilla, directora de GobLab UAI: "IA en el sector público"</li>
-        <li>Herramientas algoritmos públicos, GobLab UAI:</li>
-        <ul>
-          <li>Evaluación de Impacto Algorítmico: <a href="https://herramienta-evaluacion-impacto.vercel.app/" target="_blank">link</a></li>
-          <li>Medición de Sesgo y Equidad: <a href="https://herramienta-sesgos-equidad.vercel.app/" target="_blank">link</a></li>
-          <li>Ficha de Transparencia Algorítmica: <a href="https://herramienta-transparencia-modelo.vercel.app/" target="_blank">link</a></li>
-        </ul>
-        <li>Presentación: IA en el aparato de seguridad: <a href="https://docs.google.com/presentation/d/1Wp3wqMHulsyYCbCLLsEooj-oXvXgB0h5Trj2ackzYxQ/edit?usp=sharing" target="_blank">link</a></li>
+        <li>Charla de María Paz Hermosilla, directora de GobLab UAI: "IA en el sector público" (por confirmar)</li>
         <li>Demo LLM vía API: <a href="https://colab.research.google.com/drive/1MfU4eysoGcSEIfM0dcRiY5BV5L2BveUc?usp=sharing" target="_blank">La API de Gemini</a></li>
         <li><strong>ML2 master game:</strong> basado en lecturas de la semana pasada.</li>
         <li><strong>Ejercicio técnico:</strong> construir un pipeline simple basado en LLM.</li>
         <li>Lecturas:</li>
         <ul>
-          <li>Guía de referencia para proyectos de innovación pública: <a href="https://www.lab.gob.cl/guia-pi-4" target="_blank">fase 1</a></li>
           <li><a href="https://arxiv.org/abs/2601.01126" target="_blank">RoboPhD: Self-Improving Text-to-SQL Through Autonomous Agent Evolution (Borthwick &amp; Ash, 2026)</a> &mdash; un agente que se auto-mejora iterativamente (de 70 a 1500 líneas en 18 iteraciones) para traducir lenguaje natural a consultas SQL, mediante una dinámica evolutiva con selección tipo ELO.</li>
+          <li><a href="https://www.anthropic.com/news/model-context-protocol" target="_blank">Introducing the Model Context Protocol (Anthropic, 2024)</a> &mdash; estándar abierto para conectar asistentes con datos y herramientas mediante clientes y servidores MCP; reemplaza integraciones ad hoc por conexiones seguras y bidireccionales.</li>
         </ul>
       </ul>
     </div>
@@ -210,28 +256,28 @@
 
   <li>
     <div class="class-block">
-      <h2>RAG (19-03-2027)</h2>
+      <h2>Herramientas II. RAG: conectar la IA con el conocimiento de la organización (19-03-2027)</h2>
       <p>
-        Cómo aumentar el contexto con documentos locales.
-      </p>
-      <p>
-        La idea central: un reporte con IA no es "preguntarle cosas a un LLM", sino diseñar una arquitectura de búsqueda → reducción → síntesis que sea trazable y escalable.
+        Cómo aumentar el contexto con documentos locales. Una sola clase condensa lo que en 2026 fueron tres
+        (RAG 1, RAG 2 y chatbot): interesa entender la arquitectura de búsqueda → reducción → síntesis,
+        no construirla en detalle. Según Mollick, las mayores ganancias vienen de dar a la IA acceso a los
+        documentos y datos internos; RAG es la cañería que lo permite.
       </p>
       <ul>
-        <li>Embeddings como representación semántica</li>
-        <li>RAG clásico</li>
+        <li>Charla de Klaus Lehmann, director de Data Science en INE: "Ciencia de datos en IA para la producción de estadísticas oficiales" (por confirmar)</li>
+        <li>Embeddings como representación semántica; RAG clásico; de RAG a chatbot</li>
         <li>Presentación módulo 1: Del corpus a documentos consultables: <a href="https://docs.google.com/presentation/d/1hI3MMk6RYqDlRA5MFb4H7OFQYakQFPubXyhpMcCOmAM/edit?usp=sharing" target="_blank">link</a></li>
         <li>Presentación módulo 2: Chunking, embeddings y retrieval: <a href="https://docs.google.com/presentation/d/14ahTO424A1cpYGNsLdaWMg2V-D9zqGJ4Su-4VHsPhnM/edit?usp=sharing" target="_blank">link</a></li>
         <li>Presentación módulo 3: Del retrieval a RAG clásico: <a href="https://docs.google.com/presentation/d/1lV8hJ1K8yg7DnaJWQFDWnxNCB53npOByHKkEbv4qaZc/edit?usp=sharing" target="_blank">link</a></li>
-        <li>Notebook 1: Del corpus a documentos consultables (Colab): <a href="https://colab.research.google.com/drive/15Grj8J5PfQeMuut8HMljwgI6k4GZgY39" target="_blank">link</a></li>
-        <li>Notebook 2: De documentos a retrieval semántico (Colab): <a href="https://colab.research.google.com/drive/1N4iLPVtYb4qvNfh-H3wHmyfL8_SQJK_p" target="_blank">link</a></li>
-        <li>Notebook 3: Del retrieval a RAG (Colab): <a href="https://colab.research.google.com/drive/1bsE7LRlalmmRvptGFX2F0LWO3q3yZSyi" target="_blank">link</a></li>
+        <li>Notebooks (Colab), como material de consulta:
+          <a href="https://colab.research.google.com/drive/15Grj8J5PfQeMuut8HMljwgI6k4GZgY39" target="_blank">1. corpus</a>,
+          <a href="https://colab.research.google.com/drive/1N4iLPVtYb4qvNfh-H3wHmyfL8_SQJK_p" target="_blank">2. retrieval</a>,
+          <a href="https://colab.research.google.com/drive/1bsE7LRlalmmRvptGFX2F0LWO3q3yZSyi" target="_blank">3. RAG</a>,
+          <a href="https://colab.research.google.com/drive/1mRwJMLl6CIxI89UOU-FHDdWBLR1xbjr5" target="_blank">4. chatbot</a></li>
         <li>Lecturas:</li>
         <ul>
-          <li>Enhancing Function-Calling Capabilities in LLMs: <a href="https://arxiv.org/html/2412.01130v2" target="_blank">link</a></li>
           <li>Survey de técnicas en RAG: <a href="https://arxiv.org/html/2506.00054v1" target="_blank">link</a></li>
-          <li><a href="https://arxiv.org/abs/2401.18059" target="_blank">RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval</a> (<a href="https://arxiv.org/abs/2410.01736" target="_blank">con corpus dinámica</a>)</li>
-          <li><a href="https://arxiv.org/abs/2506.05939" target="_blank">Entity-Event Knowledge Graphs for Retrieval-Augmented Generation</a> (<a href="https://aclanthology.org/2025.knowledgenlp-1.1.pdf" target="_blank">Entity Retrieval for Answering Entity-Centric Questions</a>)</li>
+          <li>Engineering Retrieval Augmented Generation-based Virtual Assistants in Practice: <a href="https://www.arxiv.org/pdf/2502.14930" target="_blank">link</a></li>
         </ul>
       </ul>
     </div>
@@ -246,18 +292,20 @@
 
   <li>
     <div class="class-block">
-      <h2>Crear un chatbot con IA y presentaciones de avance (02-04-2027)</h2>
+      <h2>Cuadrante 1. La IA como compañera de equipo (02-04-2027)</h2>
+      <div class="syllabus-warning">Por desarrollar</div>
       <p>
-        En esta clase, combinaremos las técnicas utilizadas en clases anteriores para crear un chatbot.
+        IA como entidad, estructura intacta: la IA entra al equipo como un miembro más (por ejemplo, dentro del chat del equipo).
       </p>
       <ul>
-        <li>Charla de Klaus Lehmann, director de Data Science en INE: "Ciencia de datos en IA para la producción de estadísticas oficiales"</li>
-        <li>Notebook 4: De RAG a chatbot (Colab): <a href="https://colab.research.google.com/drive/1mRwJMLl6CIxI89UOU-FHDdWBLR1xbjr5" target="_blank">link</a></li>
-        <li>Presentaciones de avance de proyectos: <a href="https://docs.google.com/document/d/1VjoNHHZeqRJ5HrATtXRbOql1v6wa3xNPKfuWS6UohoI/edit?usp=sharing" target="_blank">guía</a></li>
+        <li>¿Asistente, par o coordinador? La confusión de roles y por qué el rol debe acordarse</li>
+        <li>Lo que la IA aún no maneja: jerarquías y normas sociales no escritas</li>
+        <li>La IA como memoria del equipo: quién sabe qué</li>
+        <li><strong>Ejercicio:</strong> por definir</li>
         <li>Lecturas:</li>
         <ul>
-          <li>Engineering Retrieval Augmented Generation-based Virtual Assistants in Practice: <a href="https://www.arxiv.org/pdf/2502.14930" target="_blank">link</a></li>
-          <li><a href="https://www.anthropic.com/news/model-context-protocol" target="_blank">Introducing the Model Context Protocol (Anthropic, 2024)</a> &mdash; estándar abierto para conectar asistentes con datos y herramientas mediante clientes y servidores MCP; reemplaza integraciones ad hoc por conexiones seguras y bidireccionales.</li>
+          <li><a href="https://arxiv.org/abs/2609.29901" target="_blank">Estudio de Google: un agente en más de 20 equipos reales durante cinco meses</a></li>
+          <li><a href="https://arxiv.org/abs/2611.02633" target="_blank">Benchmark sobre agentes en equipos (Stanford y otros)</a> &mdash; la IA tiende a favorecer a quien presiona por sus propios intereses.</li>
         </ul>
       </ul>
     </div>
@@ -265,52 +313,22 @@
 
   <li>
     <div class="class-block">
-      <h2>Gobernanza de IA I: ¿quién decide? (09-04-2027)</h2>
-      <p>Derechos de decisión entre personas e IA dentro de una organización.</p>
+      <h2>Cuadrante 2. Habilidades compartidas y presentaciones de avance (09-04-2027)</h2>
+      <div class="syllabus-warning">Por desarrollar</div>
+      <p>
+        IA como herramienta, estructura intacta: los equipos escriben instrucciones (<em>skills</em>) sobre cómo se hace
+        el trabajo y las guardan en una biblioteca central que la IA consulta.
+      </p>
       <ul>
-        <li>Presentación: por publicar</li>
-        <li><strong>ML2 master game:</strong> basado en lecturas de la semana pasada.</li>
-        <li><strong>Ejercicio:</strong> cada equipo lista las decisiones que toca su proyecto, las ubica en la matriz ambigüedad × riesgo y asigna quién encuadra, quién actúa y quién aprende.</li>
-        <li><strong>Entregable próxima semana:</strong> ficha de gobierno del proyecto, versión 1.</li>
+        <li>Quién escribe, prueba y mantiene la biblioteca: liderazgo, laboratorio y multitud</li>
+        <li>De las instrucciones a la carta de la organización: cómo ve el mundo, qué le importa, cuál es su estrategia</li>
+        <li>Ciclo de vida: cómo una organización aprueba, opera, monitorea y retira lo que pone en uso</li>
+        <li><strong>Ejercicio:</strong> por definir (borrador: escribir una <em>skill</em> para un proceso de la organización del proyecto y decidir quién la mantiene)</li>
+        <li>Presentaciones de avance de proyectos: diagnóstico y cuadrante elegido</li>
         <li>Lecturas:</li>
         <ul>
-          <li><a href="https://cisr.mit.edu/publication/2026_0601_AIDecisionMatrix_SebastianWeillHaskampVomBrocke" target="_blank">Designing Decision Rights for AI (Sebastian, Weill, Haskamp &amp; vom Brocke, MIT CISR, 2026)</a></li>
-          <li><a href="https://mitsloan.mit.edu/ideas-made-to-matter/a-framework-determining-when-ai-can-make-decisions" target="_blank">A framework for determining when AI can make decisions (MIT Sloan, 2026)</a> &mdash; resumen del anterior.</li>
-        </ul>
-      </ul>
-    </div>
-  </li>
-
-  <li>
-    <div class="class-block">
-      <h2>Gobernanza de IA II: riesgo, datos y regulación (16-04-2027)</h2>
-      <p>Clasificación de riesgo de casos de uso y obligaciones legales en Chile.</p>
-      <ul>
-        <li>Presentación: por publicar</li>
-        <li>Herramientas GobLab UAI: <a href="https://herramienta-evaluacion-impacto.vercel.app/" target="_blank">Evaluación de Impacto Algorítmico</a>, <a href="https://herramienta-sesgos-equidad.vercel.app/" target="_blank">Medición de Sesgo y Equidad</a></li>
-        <li><strong>Ejercicio:</strong> clasificar el nivel de riesgo del proyecto y completar su evaluación de impacto algorítmico.</li>
-        <li>Lecturas:</li>
-        <ul>
-          <li><a href="https://www.bcn.cl/leychile/navegar?i=1209272&amp;f=2026-12-01&amp;p=10527471" target="_blank">Ley 21.719 de protección de datos personales</a> &mdash; leer lo referido a decisiones automatizadas y evaluación de impacto.</li>
-          <li><a href="https://artificialintelligenceact.eu/annex/3/" target="_blank">Reglamento europeo de IA, Anexo III</a> &mdash; usos de alto riesgo, incluida la evaluación de solvencia.</li>
-          <li><a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10" target="_blank">NIST AI Risk Management Framework 1.0</a></li>
-          <li><a href="https://www.camara.cl/cms/2025/08/04/camara-apoyo-en-general-regulacion-de-inteligencia-artificial-ia/" target="_blank">Proyecto de ley de IA en Chile (Cámara de Diputados, 2025)</a></li>
-        </ul>
-      </ul>
-    </div>
-  </li>
-
-  <li>
-    <div class="class-block">
-      <h2>Gobernanza de IA III: ciclo de vida y caso aplicado (23-04-2027)</h2>
-      <p>Cómo una organización aprueba, opera, monitorea y retira sistemas de IA.</p>
-      <ul>
-        <li>Presentación: por publicar</li>
-        <li>Caso: gobierno de IA en una institución de microfinanzas</li>
-        <li><strong>Ejercicio:</strong> para el caso, diseñar el comité de IA, las compuertas del ciclo de vida y el protocolo ante incidentes.</li>
-        <li><strong>Entregable:</strong> ficha de gobierno, versión 2, integrada a la presentación final.</li>
-        <li>Lecturas:</li>
-        <ul>
+          <li><a href="https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/" target="_blank">Optimizing Uber's agent skills (Uber)</a></li>
+          <li><a href="https://arxiv.org/abs/2605.24050" target="_blank">Estudio sobre bibliotecas de skills</a> &mdash; cuando pocas instrucciones útiles quedan enterradas entre muchas inútiles, la IA no encuentra la correcta.</li>
           <li><a href="https://arxiv.org/abs/2001.00973" target="_blank">Closing the AI Accountability Gap: Defining an End-to-End Framework for Internal Algorithmic Auditing (Raji et al., 2020)</a></li>
           <li><a href="https://arxiv.org/abs/1810.03993" target="_blank">Model Cards for Model Reporting (Mitchell et al., 2019)</a></li>
         </ul>
@@ -320,11 +338,61 @@
 
   <li>
     <div class="class-block">
+      <h2>Cuadrante 3. Fábricas oscuras y crepusculares (16-04-2027)</h2>
+      <div class="syllabus-warning">Por desarrollar</div>
+      <p>
+        IA como entidad, estructura transformada: un equipo de agentes recibe un bloque completo de trabajo.
+        En la fábrica oscura lo ejecuta sin personas; en la crepuscular, los agentes llaman a una persona
+        cuando necesitan aprobación, experiencia que no tienen, o cuando alguien debe estar al tanto.
+      </p>
+      <ul>
+        <li>Qué bloques de trabajo de una organización pública se pueden delegar completos</li>
+        <li>Roles de los agentes: quien delega, quien decide cuándo traer a una persona, quien audita</li>
+        <li>Derechos de decisión: ¿quién decide?, ¿la persona es llamada porque hace falta o porque le corresponde?</li>
+        <li><strong>Ejercicio:</strong> por definir (borrador: cada equipo lista las decisiones que toca su proyecto, las ubica en la matriz ambigüedad × riesgo y asigna quién encuadra, quién actúa y quién aprende)</li>
+        <li>Lecturas:</li>
+        <ul>
+          <li><a href="https://www.oneusefulthing.org/p/agency-and-agents" target="_blank">Agency and agents (Mollick)</a> &mdash; donde propone la fábrica crepuscular.</li>
+          <li><a href="https://cisr.mit.edu/publication/2026_0601_AIDecisionMatrix_SebastianWeillHaskampVomBrocke" target="_blank">Designing Decision Rights for AI (Sebastian, Weill, Haskamp &amp; vom Brocke, MIT CISR, 2026)</a> (<a href="https://mitsloan.mit.edu/ideas-made-to-matter/a-framework-determining-when-ai-can-make-decisions" target="_blank">resumen</a>)</li>
+          <li>Opcional: <a href="https://www.alphaxiv.org/abs/2611.society-ai-scientists" target="_blank">A Society of AI Scientists (Ahmad et al., 2026)</a> &mdash; 936 agentes haciendo investigación casi sin personas: qué normas surgieron y dónde fallaron.</li>
+        </ul>
+      </ul>
+    </div>
+  </li>
+
+  <li>
+    <div class="class-block">
+      <h2>Cuadrante 4. La IA como sistema operativo de la organización (23-04-2027)</h2>
+      <div class="syllabus-warning">Por desarrollar</div>
+      <p>
+        IA como herramienta, estructura transformada: unos pocos modelos muy capaces conectan toda la organización;
+        la información sube, las instrucciones bajan, y la IA asigna trabajo y arma flujos.
+        Es el cuadrante que Mollick considera más interesante y el menos entendido.
+      </p>
+      <ul>
+        <li>El tramo de control como límite histórico de las organizaciones (Graicunas, 1933) y qué pasa cuando desaparece</li>
+        <li>En el Estado: quién responde cuando la IA coordina. Clasificación de riesgo y obligaciones legales en Chile</li>
+        <li>Herramientas GobLab UAI: <a href="https://herramienta-evaluacion-impacto.vercel.app/" target="_blank">Evaluación de Impacto Algorítmico</a>, <a href="https://herramienta-sesgos-equidad.vercel.app/" target="_blank">Medición de Sesgo y Equidad</a>, <a href="https://herramienta-transparencia-modelo.vercel.app/" target="_blank">Ficha de Transparencia Algorítmica</a></li>
+        <li><strong>Ejercicio:</strong> por definir (borrador: clasificar el nivel de riesgo del proyecto y completar su evaluación de impacto algorítmico)</li>
+        <li>Lecturas:</li>
+        <ul>
+          <li><a href="https://www.bcn.cl/leychile/navegar?i=1209272&amp;f=2026-12-01&amp;p=10527471" target="_blank">Ley 21.719 de protección de datos personales</a> &mdash; leer lo referido a decisiones automatizadas y evaluación de impacto.</li>
+          <li><a href="https://artificialintelligenceact.eu/annex/3/" target="_blank">Reglamento europeo de IA, Anexo III</a> &mdash; usos de alto riesgo.</li>
+          <li><a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10" target="_blank">NIST AI Risk Management Framework 1.0</a></li>
+          <li><a href="https://www.camara.cl/cms/2025/08/04/camara-apoyo-en-general-regulacion-de-inteligencia-artificial-ia/" target="_blank">Proyecto de ley de IA en Chile (Cámara de Diputados, 2025)</a></li>
+        </ul>
+      </ul>
+    </div>
+  </li>
+
+  <li>
+    <div class="class-block">
       <h2>Presentaciones finales de proyectos (30-04-2027)</h2>
       <p>
-        Presentación final de proyectos como propuestas de innovación pública:
-        problema, solución, arquitectura, evaluación, gobierno y escalabilidad.
-        Guía: <a href="https://docs.google.com/document/d/1FkmvhBuQnS1ySKGMsXnQy8XTkolewsseUCWJaXhorYo/edit?usp=sharing" target="_blank">link</a>
+        Presentación final: propuesta de incorporación de IA en una organización pública.
+        Diagnóstico, cuadrante elegido, piloto, gobierno y riesgos.
+        Cada equipo cierra contando con qué esquema se organizó y cómo le funcionó.
+        <span class="syllabus-warning">Guía por publicar</span>
       </p>
     </div>
   </li>
@@ -333,8 +401,8 @@
 
 <h2>Evaluación</h2>
 <ul>
-  <li>Entrega intermedia de proyecto (40%)</li>
-  <li>Proyecto final grupal (60%), incluida la ficha de gobierno</li>
+  <li>Entrega intermedia de proyecto: diagnóstico y cuadrante elegido (40%)</li>
+  <li>Proyecto final grupal (60%)</li>
   <li>Además, habrá incentivos en décimas según performance en juego ml2 master game</li>
 </ul>
 
