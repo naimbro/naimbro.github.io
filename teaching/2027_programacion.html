@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Programación</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      max-width: 900px;
+      margin: 2em auto;
+      padding: 1em;
+      background-color: #fdfdfd;
+      color: #333;
+      line-height: 1.6;
+    }
+    h1, h2 {
+      color: #0a3d62;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 0.2em;
+    }
+    h1 {
+      margin-bottom: 0.3em;
+    }
+    h3 {
+      color: #0a3d62;
+      margin: 1.8em 0 0.6em;
+    }
+    ol {
+      padding-left: 1.2em;
+    }
+    li {
+      margin-bottom: 0.35em;
+    }
+    ul {
+      margin-top: 0.5em;
+      margin-bottom: 1.2em;
+    }
+    a {
+      color: #1e3799;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .info {
+      background-color: #eaf2f8;
+      padding: 1em;
+      border-left: 5px solid #0a3d62;
+      margin-bottom: 2em;
+    }
+    .box {
+      background-color: #f7f7f2;
+      border-left: 4px solid #b3a37a;
+      padding: 0.8em 1em;
+      margin: 1em 0 1.6em;
+    }
+    .class-block {
+      margin-bottom: 2em;
+    }
+    .highlight {
+      background-color: #fff3b0;
+      padding: 0.1em 0.35em;
+    }
+    .deliverable {
+      color: #6b3a17;
+      font-weight: 600;
+    }
+    .game {
+      color: #7b2d8e;
+      background-color: #f6e9fb;
+      padding: 0.1em 0.45em;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+    .control {
+      color: #8a1c1c;
+      background-color: #fde3de;
+      padding: 0.1em 0.45em;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+    .staff-box {
+      background-color: #eef4f8;
+      border-left: 5px solid #35617d;
+      padding: 0.9em 1.2em;
+      margin: 0 0 2em;
+    }
+    .staff-box h3 {
+      margin: 0 0 0.2em;
+      color: #35617d;
+      font-size: 1.05em;
+    }
+    .staff-box .aside {
+      color: #6b7d88;
+      font-size: 0.9em;
+      margin: 0 0 0.8em;
+    }
+    .staff-box ul {
+      margin: 0;
+      padding-left: 1.2em;
+    }
+    .syllabus-warning {
+      display: inline-block;
+      background-color: #fff3b0;
+      color: #5c4a00;
+      font-size: 0.85em;
+      font-weight: 600;
+      padding: 0.25em 0.6em;
+      margin-bottom: 0.4em;
+      border-radius: 4px;
+    }
+    table.mapa {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0 1.5em 0;
+      font-size: 0.95em;
+    }
+    table.mapa th, table.mapa td {
+      border: 1px solid #ccd6dd;
+      padding: 0.6em 0.8em;
+      text-align: left;
+      vertical-align: top;
+    }
+    table.mapa th {
+      background-color: #eaf2f8;
+      color: #0a3d62;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="info">
+    <h1>Curso: Programación</h1>
+    <p><strong>Profesor:</strong> Naim Bro (<code>naim.bro.k [at] uai.cl</code>)<br>
+    <strong>Ayudantes:</strong> tres, por confirmar<br>
+    <strong>Sigla:</strong> TICS502, sección 1<br>
+    <strong>Carrera/Programa:</strong> Doble título Sociología - Ingeniería Comercial, tercer año<br>
+    <strong>Escuela:</strong> Universidad Adolfo Ibáñez, primer semestre de 2027<br>
+    <strong>Horario de clases:</strong> lunes, 10:00-12:40<br>
+    <strong>Horario de oficina:</strong> Oficina 260-A (coordinar por mail previamente)</p>
+  </div>
+
+  <div class="syllabus-warning">Borrador: segunda versión. Ayudantes, contrapartes, casos y materiales por confirmar</div>
+
+  <h2>Descripción general</h2>
+  <p>Este curso desarrolla el pensamiento computacional y las habilidades de programación en Python, aplicados a problemas de la sociología y los negocios. Los estudiantes aprenderán los fundamentos de la lógica de programación y los usarán para obtener datos desde archivos, APIs y páginas web, para organizarlos y procesarlos, y para analizarlos con modelos de inteligencia artificial llamados desde su propio código.</p>
+
+  <p>En 2027 el curso se dicta con Metodologías de Aprendizaje Transformadoras (MAT): se organiza como un proyecto semestral por grupos, con entregas por etapas. Cada grupo trabajará con una organización real &mdash;una empresa, un organismo público, una fundación o un medio&mdash; y construirá para ella una <strong>herramienta de datos</strong>: un programa que reúne, ordena y lee información que la organización necesita y que hoy revisa a mano o no alcanza a revisar.</p>
+
+  <div class="box">
+    <strong>Pregunta guía general del curso:</strong> ¿Qué información necesita una organización que hoy nadie alcanza a reunir o a leer a mano, y cómo escribimos un programa que lo haga por ella?
+  </div>
+
+  <p><strong>Relación con los cursos anteriores:</strong> el curso da por sabido lo aprendido en la línea de Métodos de Investigación (Desafiando Nuestras Intuiciones: Razonando a Partir de Datos, Descripción y Visualización de Datos, y Razonamiento Cuantitativo con Datos II). No vuelve a enseñar estadística descriptiva ni visualización. El lenguaje cambia de R a Python y el foco cambia de describir una base ya armada a escribir el programa que la produce.</p>
+
+  <table class="mapa">
+    <tr>
+      <th>Unidad</th>
+      <th>Clases</th>
+      <th>Qué se aprende</th>
+      <th>Qué avanza el proyecto</th>
+    </tr>
+    <tr>
+      <td><strong>I. Pensar en pasos</strong></td>
+      <td>1&ndash;5</td>
+      <td>Variables, condicionales, ciclos y funciones</td>
+      <td>Sprint 1: organización, necesidad, fuentes y plan</td>
+    </tr>
+    <tr>
+      <td><strong>II. Guardar y ordenar</strong></td>
+      <td>6&ndash;8</td>
+      <td>Listas, diccionarios, archivos, errores y programación con IA</td>
+      <td>Primeros datos de la organización leídos por código</td>
+    </tr>
+    <tr>
+      <td><strong>III. Obtener datos</strong></td>
+      <td>9&ndash;10</td>
+      <td>APIs y web scraping</td>
+      <td>Sprint 2: el recolector</td>
+    </tr>
+    <tr>
+      <td><strong>IV. Leer con IA</strong></td>
+      <td>11&ndash;12</td>
+      <td>Modelos de lenguaje vía API y su validación</td>
+      <td>Sprint 3: el lector</td>
+    </tr>
+    <tr>
+      <td><strong>V. Entregar</strong></td>
+      <td>13&ndash;14</td>
+      <td>Integración y documentación</td>
+      <td>Herramienta final y demo day</td>
+    </tr>
+  </table>
+
+  <h2>Resultados de aprendizaje</h2>
+  <p>Al finalizar el curso, los estudiantes serán capaces de:</p>
+  <ol>
+    <li><strong>Construir</strong> en grupo una herramienta de datos para una organización real, y defenderla ante ella.</li>
+    <li><strong>Descomponer</strong> un problema de una organización en pasos que un programa pueda ejecutar.</li>
+    <li><strong>Escribir</strong> programas en Python con variables, condicionales, ciclos, funciones, listas y diccionarios.</li>
+    <li><strong>Obtener</strong> datos desde archivos, APIs y páginas web, evaluando su calidad y las condiciones legales y éticas de su uso.</li>
+    <li><strong>Integrar</strong> un modelo de lenguaje vía API en un programa y medir cuánto se equivoca frente a una revisión humana.</li>
+    <li><strong>Leer, depurar y explicar</strong> código propio, ajeno o generado por IA.</li>
+  </ol>
+
+  <h2>Metodología de aprendizaje</h2>
+  <ul>
+    <li><strong>Aprendizaje basado en proyectos:</strong> el producto central del semestre es la herramienta de datos de cada grupo.</li>
+    <li><strong>Sprints:</strong> el proyecto avanza en tres entregas parciales y una final. Después de cada una hay rúbrica y comentarios; la entrega siguiente indica qué observaciones se incorporaron, cuáles no y por qué.</li>
+    <li><strong>Forma de la clase:</strong> mapa de lo visto, código nuevo en pantalla, un caso en grupos con el profesor como contraparte, y exposición de los grupos en el segundo bloque.</li>
+    <li><strong>Acompañamiento:</strong> cada grupo tiene un ayudante asignado y se reúne con él o ella regularmente (ver «Ayudantes y acompañamiento»).</li>
+    <li><strong>Juego ML2:</strong> las clases cierran con <a href="https://naimbro.github.io/ml2-master-game/" target="_blank">ML2 Master</a>, un juego en tiempo real de preguntas abiertas sobre lo visto y lo leído.</li>
+    <li><strong>Evidencia individual:</strong> la bitácora, dos controles y la defensa individual complementan los productos grupales.</li>
+  </ul>
+
+  <div class="info">
+    <p><strong>Uso de IA en el curso:</strong> primero a mano, después con IA.</p>
+    <ul>
+      <li>Clases 1 a 7: en sala se programa sin asistentes de IA.</li>
+      <li>Desde la clase 8: la IA se usa abiertamente para escribir y depurar código. Lo que se entrega debe ser comprendido, verificado y declarado en la bitácora.</li>
+      <li>Los controles individuales se rinden sin IA.</li>
+      <li>Por qué: <a href="https://www.pnas.org/doi/10.1073/pnas.2422633122" target="_blank">Bastani et al. (PNAS, 2025)</a>; <a href="https://cepr.org/publications/dp21577" target="_blank">Strömberg, Lei y Wu (2026)</a>; <a href="https://every.to/p/think-first-ai-second" target="_blank">piensa primero, IA después</a>.</li>
+    </ul>
+  </div>
+
+  <h2>Proyecto y contraparte</h2>
+  <p>Cada grupo elige una organización y una persona de contacto en ella. La contraparte no supervisa el trabajo: participa en dos momentos.</p>
+  <ul>
+    <li><strong>Al inicio (Sprint 1):</strong> confirma que la necesidad de información es real y cuenta cómo se resuelve hoy.</li>
+    <li><strong>Al cierre (demo day):</strong> ve la herramienta funcionando y comenta si le sirve.</li>
+  </ul>
+  <p>El curso ofrecerá una lista de organizaciones disponibles; los grupos también pueden proponer la suya. <span class="syllabus-warning">Lista por confirmar</span></p>
+  <p>Ejemplos de herramienta: un monitor de licitaciones para un proveedor del Estado; un seguidor de precios de la competencia para un comercio; un clasificador de reclamos o reseñas para un servicio; un monitor de prensa para una fundación.</p>
+
+  <h2>Ayudantes y acompañamiento</h2>
+  <p>El curso cuenta con tres ayudantes, para un acompañamiento cercano. No hay ayudantías para todo el curso: cada grupo tiene un ayudante asignado y se reúne con él o ella regularmente.</p>
+  <ul>
+    <li><strong>Reuniones de grupo:</strong> una cada dos semanas, de unos 30 minutos, con todo el grupo presente y el cuaderno abierto. Se agendan fuera del horario de clases. <span class="syllabus-warning">Frecuencia por confirmar</span></li>
+    <li><strong>Registro de reuniones:</strong> el ayudante registra cada reunión el mismo día: fecha, asistentes, avance y acuerdos. El profesor revisa el registro cada semana. <span class="syllabus-warning">Formulario por publicar</span></li>
+    <li><strong>Bitácora del ayudante:</strong> cada ayudante lleva además una entrada por estudiante y por sprint, y una síntesis final. La ven sólo el profesor y quien la escribió.</li>
+  </ul>
+
+  <div class="staff-box">
+    <h3>Equipo docente: sistema de registro de reuniones</h3>
+    <p class="aside">Este recuadro es para el profesor y los ayudantes. <span class="syllabus-warning">Pendiente: por construir antes de marzo</span></p>
+    <ul>
+      <li><strong>Formulario único</strong>, que el ayudante llena el mismo día de cada reunión: grupo y fecha, asistentes (casillas), qué se revisó, estado del proyecto (verde, amarillo o rojo), acuerdos y una alerta opcional para el profesor.</li>
+      <li><strong>Planilla de seguimiento</strong>, con dos vistas: semanas desde la última reunión de cada grupo, y asistencia acumulada por estudiante.</li>
+      <li>Se arma con los grupos G01 a G09 genéricos y se completa con los nombres en marzo.</li>
+    </ul>
+  </div>
+
+  <h2>Clases</h2>
+  <p>Catorce clases, los lunes de 10:00 a 12:40. No hay clase el lunes 21 de junio (Día Nacional de los Pueblos Indígenas) ni el lunes 28 de junio (San Pedro y San Pablo).</p>
+  <p>En el calendario: <span class="deliverable">entregas del proyecto y bitácora</span> &middot; <span class="control">Control</span> &middot; <span class="game">Juego ML2</span></p>
+
+  <h3>Unidad I. Pensar en pasos</h3>
+  <ol>
+    <li>
+      <div class="class-block">
+        <b>Programar cuando la IA programa: introducción al curso y al proyecto</b> (lunes 15-03-2027, 10:00-12:40)
+        <ul>
+          <li>Presentación del curso, la evaluación y el proyecto con contraparte.</li>
+          <li>De R a Python en Google Colab: qué se parece y qué cambia.</li>
+          <li>Actividad: escribir en castellano las instrucciones de una tarea cotidiana para que otro grupo las ejecute al pie de la letra.</li>
+          <li>Lectura: Severance, cap. 1.</li>
+        </ul>
+      </div>
+    </li>
+
+    <li>
+      <div class="class-block">
+        <b>Variables, tipos y texto</b> (lunes 22-03-2027, 10:00-12:40)
+        <ul>
+          <li>Variables, números, texto y booleanos; operadores; <code>print()</code>, <code>input()</code> y f-strings; métodos de texto.</li>
+          <li>Caso: una pyme pide una calculadora de cotizaciones con IVA y descuentos.</li>
+          <li>Lectura: Severance, caps. 2 y 6.</li>
+          <li class="deliverable">Inicio Sprint 1: organización, necesidad, fuentes y plan. Se presenta en la clase 5. Asignación de ayudante a cada grupo.</li>
+          <li><span class="game">Juego ML2</span> <a href="https://naimbro.github.io/ml2-master-game/" target="_blank">repaso y discusión con preguntas abiertas</a>.</li>
+        </ul>
+      </div>
+    </li>
+
+    <li>
+      <div class="class-block">
+        <b>Decisiones: condicionales</b> (lunes 29-03-2027, 10:00-12:40)
+        <ul>
+          <li><code>if</code>, <code>elif</code> y <code>else</code>; comparaciones; <code>and</code>, <code>or</code> y <code>not</code>.</li>
+          <li>Caso: una institución financiera pide las reglas para preaprobar un crédito. ¿A quién dejan fuera?</li>
+          <li>Lectura: Severance, cap. 3.</li>
+          <li class="deliverable">Bitácora individual, semana 1.</li>
+          <li><span class="game">Juego ML2</span> <a href="https://naimbro.github.io/ml2-master-game/" target="_blank">repaso y discusión con preguntas abiertas</a>.</li>
+        </ul>
+      </div>
+    </li>
+
+    <li>
+      <div class="class-block">
+        <b>Repetición: ciclos</b> (lunes 05-04-2027, 10:00-12:40)
+        <ul>
+          <li><code>for</code>, <code>while</code> y <code>range()</code>; contadores y acumuladores.</li>
+          <li>Caso: aplicar las reglas de la clase 3 a 5.000 solicitudes y contar a quién dejan fuera.</li>
+          <li>Lectura: Severance, cap. 5.</li>
+          <li class="deliverable">Bitácora individual, semana 2.</li>
+          <li><span class="game">Juego ML2</span> <a href="https://naimbro.github.io/ml2-master-game/" target="_blank">repaso y discusión con preguntas abiertas</a>.</li>
+        </ul>
+      </div>
+    </li>
+
+    <li>
+      <div class="class-block">
+        <b>Funciones y presentaciones del Sprint 1</b> (lunes 12-04-2027, 10:00-12:40)
+        <ul>
+          <li><code>def</code>, parámetros y <code>return</code>; dividir un problema en partes.</li>
+          <li>Caso: una consultora empaqueta sus reglas como funciones para tres clientes distintos.</li>
+          <li>Lectura: Severance, cap. 4.</li>
+          <li class="deliverable">Entrega y presentación del Sprint 1: cuatro minutos por grupo.</li>
+          <li class="deliverable">Bitácora individual, semana 3.</li>
+        </ul>
+      </div>
+    </li>
+  </ol>
+
+  <h3>Unidad II. Guardar y ordenar</h3>
+  <ol start="6">
+    <li>
+      <div class="class-block">
+        <b>Listas y diccionarios</b> (lunes 19-04-2027, 10:00-12:40)
+        <ul>
+          <li><span class="control">Control 1</span> individual, sin IA: clases 2 a 5.</li>
+          <li>Listas, diccionarios y estructuras anidadas; recorrerlas con ciclos; el formato JSON.</li>
+          <li>Caso: el catálogo de una tienda en línea llega como un JSON de tres niveles.</li>
+          <li>Lectura: Severance, caps. 8 y 9.</li>
+          <li class="deliverable">Retroalimentación del Sprint 1.</li>
+        </ul>
+      </div>
+    </li>
+
+    <li>
+      <div class="class-block">
+        <b>Archivos y tablas</b> (lunes 26-04-2027, 10:00-12:40)
+        <ul>
+          <li>Leer y escribir archivos de texto y CSV; <code>pandas</code> como puente desde <code>dplyr</code>.</li>
+          <li>Caso: una fundación entrega doce planillas mensuales con formatos distintos y pide una sola.</li>
+          <li>Lectura: Severance, cap. 7.</li>
+          <li class="deliverable">Bitácora individual, semana 4.</li>
+          <li><span class="game">Juego ML2</span> <a href="https://naimbro.github.io/ml2-master-game/" target="_blank">repaso y discusión con preguntas abiertas</a>.</li>
+        </ul>
+      </div>
+    </li>
+
+    <li>
+      <div class="class-block">
+        <b>Errores, depuración y programar con IA</b> (lunes 03-05-2027, 10:00-12:40)
+        <ul>
+          <li>Leer un mensaje de error; <code>try</code> y <code>except</code>; probar un programa por partes.</li>
+          <li>Programar con un asistente de IA: pedir, leer, verificar y corregir.</li>
+          <li>Caso: una empresa hereda un programa escrito con IA que falla; cada grupo lo audita y lo arregla.</li>
+          <li class="deliverable">Inicio Sprint 2: el recolector. Se entrega antes de la clase 12.</li>
+          <li class="deliverable">Bitácora individual, semana 5.</li>
+          <li><span class="game">Juego ML2</span> <a href="https://naimbro.github.io/ml2-master-game/" target="_blank">repaso y discusión con preguntas abiertas</a>.</li>
+        </ul>
+      </div>
+    </li>
+  </ol>
+
+  <h3>Unidad III. Obtener datos</h3>
+  <ol start="9">
+    <li>
+      <div class="class-block">
+        <b>Datos por API</b> (lunes 10-05-2027, 10:00-12:40)
+        <ul>
+          <li>Qué es una API; <code>requests</code>; parámetros, claves y límites; de JSON a tabla.</li>
+          <li>Fuentes: <a href="https://www.chilecompra.gob.cl/api/" target="_blank">API de Mercado Público</a> y <a href="https://datos.gob.cl/" target="_blank">datos.gob.cl</a>.</li>
+          <li>Caso: un proveedor quiere saber qué está licitando el Estado en su rubro.</li>
+          <li>Lectura: Severance, cap. 13.</li>
+          <li class="deliverable">Bitácora individual, semana 6.</li>
+          <li><span class="game">Juego ML2</span> <a href="https://naimbro.github.io/ml2-master-game/" target="_blank">repaso y discusión con preguntas abiertas</a>.</li>
+        </ul>
+      </div>
+    </li>
+
+    <li>
+      <div class="class-block">
+        <b>Web scraping</b> (lunes 17-05-2027, 10:00-12:40)
+        <ul>
+          <li><span class="control">Control 2</span> individual, sin IA: clases 6 a 9.</li>
+          <li>HTML básico; <code>BeautifulSoup</code>; recorrer varias páginas con un ciclo.</li>
+          <li>Qué se puede recolectar: términos de uso, <code>robots.txt</code> y datos personales (<a href="https://www.bcn.cl/leychile/navegar?i=1209272" target="_blank">Ley 21.719</a>).</li>
+          <li>Caso: un comercio quiere seguir los precios de su competencia.</li>
+          <li>Lectura: Severance, cap. 12.</li>
+        </ul>
+      </div>
+    </li>
+  </ol>
+
+  <h3>Unidad IV. Leer con IA</h3>
+  <ol start="11">
+    <li>
+      <div class="class-block">
+        <b>IA vía API (1): un modelo de lenguaje dentro de un programa</b> (lunes 24-05-2027, 10:00-12:40)
+        <ul>
+          <li>Llamar a un modelo desde Python: instrucciones, clave y costo; respuestas estructuradas en JSON; un ciclo sobre cientos de textos.</li>
+          <li>Caso: un servicio recibió 2.000 reclamos que nadie ha leído; clasificarlos por tema y urgencia.</li>
+          <li>Material de referencia: <a href="https://colab.research.google.com/drive/1MfU4eysoGcSEIfM0dcRiY5BV5L2BveUc?usp=sharing" target="_blank">la API de Gemini</a> (cuaderno de Machine Learning II, por adaptar).</li>
+          <li class="deliverable">Inicio Sprint 3: el lector. Se presenta en la clase 13.</li>
+          <li class="deliverable">Bitácora individual, semana 7.</li>
+          <li><span class="game">Juego ML2</span> <a href="https://naimbro.github.io/ml2-master-game/" target="_blank">repaso y discusión con preguntas abiertas</a>.</li>
+        </ul>
+      </div>
+    </li>
+
+    <li>
+      <div class="class-block">
+        <b>IA vía API (2): ¿cuánto se equivoca?</b> (lunes 31-05-2027, 10:00-12:40)
+        <ul>
+          <li>Etiquetar a mano una muestra; comparar con el modelo; ajustar las instrucciones; decidir qué queda para revisión humana.</li>
+          <li>Caso: el directorio pregunta cuánto se equivoca la IA antes de aprobar su uso.</li>
+          <li class="deliverable">Entrega del Sprint 2: el enlace al cuaderno del recolector, en Webcursos antes de las 10:00. Sin presentación oral; la retroalimentación llega por escrito.</li>
+          <li class="deliverable">Bitácora individual, semana 8.</li>
+          <li><span class="game">Juego ML2</span> <a href="https://naimbro.github.io/ml2-master-game/" target="_blank">repaso y discusión con preguntas abiertas</a>.</li>
+        </ul>
+      </div>
+    </li>
+  </ol>
+
+  <h3>Unidad V. Entregar</h3>
+  <ol start="13">
+    <li>
+      <div class="class-block">
+        <b>Del cuaderno a la herramienta</b> (lunes 07-06-2027, 10:00-12:40)
+        <ul>
+          <li>Unir recolección, procesamiento e IA en un programa que corre de principio a fin; documentarlo para quien lo va a usar.</li>
+          <li class="deliverable">Entrega y presentación del Sprint 3: cuatro minutos por grupo, como ensayo del demo day.</li>
+          <li class="deliverable">Retroalimentación del Sprint 2.</li>
+          <li class="deliverable">Bitácora individual, semana 9.</li>
+        </ul>
+      </div>
+    </li>
+
+    <li>
+      <div class="class-block">
+        <span class="highlight"><b>Demo day ante las contrapartes</b> (lunes 14-06-2027, 10:00-12:40)</span>
+        <ul>
+          <li>Cada grupo corre su herramienta en vivo: cinco minutos y tres de preguntas del curso, los ayudantes y las contrapartes.</li>
+          <li>Defensa individual: el profesor elige quién explica cada parte del código.</li>
+          <li class="deliverable">Entrega final: el cuaderno, su documentación y el comentario de la contraparte.</li>
+          <li class="deliverable">Síntesis final de la bitácora individual.</li>
+        </ul>
+      </div>
+    </li>
+  </ol>
+
+  <h2>Evaluación</h2>
+  <p>Las ponderaciones suman 100%. <span class="syllabus-warning">Propuesta por confirmar</span></p>
+  <ul>
+    <li><span class="control">Controles individuales (20%)</span>: dos controles de programación en sala, sin IA, de 10% cada uno.</li>
+    <li><strong>Bitácora individual de aprendizaje (10%)</strong>: nueve entradas semanales, de las que se cuentan las ocho mejores, y una síntesis final.</li>
+    <li><strong>Sprint 1 - Propuesta (10%)</strong>: organización y contacto, necesidad de información, fuentes posibles y plan.</li>
+    <li><strong>Sprint 2 - El recolector (20%)</strong>: programa que obtiene los datos por código (archivos, API o scraping) y los deja ordenados.</li>
+    <li><strong>Sprint 3 - El lector (15%)</strong>: uso de un modelo de lenguaje vía API sobre los datos recolectados, con su validación contra una muestra revisada a mano.</li>
+    <li><strong>Herramienta final y demo day (25%)</strong>: 15% grupal por el programa, su documentación y su utilidad para la contraparte; 10% individual por la defensa oral.</li>
+  </ul>
+
+  <div class="box">
+    <strong>La nota grupal se ajusta a cada integrante.</strong> <span class="syllabus-warning">Propuesta por confirmar</span>
+    <ul>
+      <li><strong>Defensa individual:</strong> en las presentaciones de los sprints y en el demo day, el profesor o un ayudante elige quién responde y qué parte del código explica.</li>
+      <li><strong>Reparto del trabajo:</strong> la bitácora semanal incluye la pregunta «¿qué hizo cada integrante de tu grupo esta semana?». Se describe, no se califica; la leen sólo el profesor y los ayudantes.</li>
+      <li><strong>Factor de contribución:</strong> la nota de cada sprint es la del grupo multiplicada por un factor individual entre 0,6 y 1,0. Parte en 1,0 y baja sólo cuando coinciden al menos dos de tres evidencias: inasistencia a las reuniones con el ayudante, una bitácora propia sin aporte, y lo que describen las bitácoras del resto del grupo.</li>
+    </ul>
+  </div>
+
+  <h2>Criterios transversales</h2>
+  <ul>
+    <li><strong>Funciona:</strong> el programa corre de principio a fin en un cuaderno nuevo.</li>
+    <li><strong>Se entiende:</strong> cualquier integrante puede explicar cualquier línea del código, la haya escrito quien la haya escrito.</li>
+    <li><strong>Trazabilidad:</strong> las fuentes, las decisiones y el uso de IA quedan documentados.</li>
+    <li><strong>Uso responsable de los datos:</strong> se respetan los términos de las fuentes y la protección de datos personales.</li>
+    <li><strong>Utilidad:</strong> la herramienta responde a la necesidad que planteó la contraparte.</li>
+  </ul>
+
+  <h2>Bibliografía</h2>
+  <ul>
+    <li>Texto base: Charles Severance, <a href="https://es.py4e.com/book" target="_blank"><i>Python para todos: explorando la información con Python 3</i></a> (gratuito; <a href="https://www.py4e.com/book" target="_blank">versión en inglés</a>).</li>
+    <li>Complementario: Al Sweigart, <a href="https://automatetheboringstuff.com/" target="_blank"><i>Automate the Boring Stuff with Python</i></a>, 3.ª edición (gratuito en línea).</li>
+  </ul>
+
+</body>
+</html>
